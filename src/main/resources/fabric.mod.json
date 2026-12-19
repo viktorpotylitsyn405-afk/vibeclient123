@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "popcornclient12",
+  "version": "${version}",
+  "name": "Popcorn Client",
+  "description": "A modular client-side Minecraft utility client.",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["popcornclient12.PopcornClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
